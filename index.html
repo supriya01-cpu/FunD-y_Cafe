@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FunDay Cafe Menu</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #fff3e0, #ffe0f7);
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #a1bce2;
+      color: white;
+    }
+    header img {
+      width: 220px;
+      border-radius: 20px;
+    }
+    nav {
+      background: #a1b0ef;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      margin: 0 15px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #9f6a6a;
+    }
+    .search-bar {
+      margin: 20px auto;
+      text-align: center;
+    }
+    .search-bar input {
+      padding: 10px;
+      width: 60%;
+      font-size: 16px;
+      border: 2px solid #ae97a1;
+      border-radius: 10px;
+    }
+    section {
+      margin: 40px auto;
+      width: 90%;
+      max-width: 900px;
+      text-align: center;
+      background: rgb(218, 159, 159);
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #9a7283;
+    }
+    section img {
+      width: 90%;
+      max-height: 900px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      padding: 10px;
+      font-size: 18px;
+      border-bottom: 1px solid #c99d9d;
+    }
+    ul li:last-child {
+      border-bottom: none;
+    }
+    .order-info {
+      background: #ffe0f7;
+      padding: 20px;
+      text-align: center;
+      border-radius: 15px;
+      margin: 20px auto;
+      width: 90%;
+      max-width: 900px;
+      font-size: 18px;
+      box-shadow: 0 4px 15px rgba(40, 52, 88, 0.1);
+    }
+    .order-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 20px;
+      background: #25d366;
+      color: white;
+      border-radius: 10px;
+      font-size: 18px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .order-btn:hover {
+      background: #128c7e;
+    }
+    footer {
+      background: #cc829f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    footer p {
+      margin: 6px 0;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="Cafe Logo">
+    <h1>FunDay Cafe Menu</h1>
+    <p>Delicious Veg Meals with Fun!</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#beverages">Beverages</a>
+    <a href="#desserts">Desserts</a>
+    <a href="#mains">Mains</a>
+    <a href="#burgers">Burgers</a>
+  </nav>
+
+  <!-- Search -->
+  <div class="search-bar">
+    <input type="text" id="search" placeholder="🔍 Search for items...">
+  </div>
+
+  <!-- Order Info -->
+  <div class="order-info">
+    <p>📍 Address: XYZ</p>
+    <p>📞 Order Now: <strong>+91-9876543210</strong></p>
+    <p>🚚 Delivery available within <strong>10 km range</strong></p>
+    <a href="https://wa.me/919876543210" target="_blank" class="order-btn">📲 Order on WhatsApp</a>
+  </div>
+
+  <!-- Beverages Section -->
+  <section id="beverages">
+    <h2>🥤 Beverages</h2>
+    <img src="coffee.png" alt="beverages">
+     <img src="tea.png" alt="beverages">
+    <ul>
+     <li>Hot Coffee - ₹65/-</li>
+      <li>Cold Coffee - ₹95/-</li>
+      <li>Black Coffee - ₹40/-</li>
+      <li>Black Coffee with Sugar - ₹45/-</li>
+      <li>Green Tea - ₹60/-</li>
+      <li>Masala Milk Tea - ₹65/-</li>
+      <li>Lemon Tea - ₹35/-</li>
+      <li>Hot Water per glass - ₹10/-</li>
+    </ul>
+  </section>
+
+  <!-- Desserts Section -->
+  <section id="desserts">
+    <h2>🍨 Desserts</h2>
+    <img src="icecream.png" alt="Desserts">
+    <ul>
+      <li>Vanilla Ice Cream - ₹40</li>
+      <li>Chocolate Ice Cream - ₹50</li>
+      <li>Strawberry Ice Cream - ₹50</li>
+    </ul>
+  </section>
+
+  <!-- Mains Section -->
+  <section id="mains">
+    <h2>🍝 Mains (Pasta, Maggi & Momos)</h2>
+    <img src="mainCource.png" alt="Mains">
+    <ul>
+      <li>Homemade Pasta - ₹90 (Half) / ₹160 (Full)</li>
+      <li>Veggie Pasta - ₹50 (Half) / ₹90 (Full)</li>
+      <li>White Sauce Pasta - ₹70 (Half) / ₹120 (Full)</li>
+      <li>Plain Maggi - ₹25 (Half) / ₹40 (Full)</li>
+      <li>Veggie Maggi - ₹40 (Half) / ₹65 (Full)</li>
+      <li>Schezwan Noodles - ₹80</li>
+    </ul>
+  </section>
+
+    <!-- Momos Section -->
+  <section id="momos">
+    <h2>🥟 Momos</h2>
+    <img src="momos.jpg" alt="Momos">
+    <ul>
+      <li>Veggie Momos (5 pcs) - ₹65 | (12 pcs) - ₹130</li>
+      <li>Soybean Momos (5 pcs) - ₹50 | (12 pcs) - ₹90</li>
+      <li>Steam Momos (5 pcs) - ₹30 | (12 pcs) - ₹50</li>
+    </ul>
+  </section>
+
+
+  <!-- Burgers Section -->
+  <section id="burgers">
+    <h2>🍔 Burgers</h2>
+    <img src="burger.png" alt="Burgers">
+    <ul>
+      <li>Paneer Burger - ₹60</li>
+      <li>Cheese Burger - ₹80</li>
+      <li>Grilled Cheese Burger - ₹90</li>
+      <li>Plain Burger - ₹45</li>
+      <li>Grilled Paneer Burger - ₹70</li>
+      <li>Plain Grilled Burger - ₹55</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>⏰ Opening Hours: 10:00 AM – 10:00 PM</p>
+    <p>📍 Address: XYZ</p>
+    <p>📞 Phone: +91-9876543210</p>
+    <p>📧 Email: fundaycafe@gmail.com</p>
+    <p>🚚 Delivery available within 10 km range</p>
+    <p>© 2025 FunDay Cafe | Taste with Fun</p>
+  </footer>
+
+  <!-- Search Script -->
+  <script>
+    document.getElementById('search').addEventListener('keyup', function() {
+      let filter = this.value.toLowerCase();
+      let items = document.querySelectorAll('ul li');
+      items.forEach(function(item) {
+        let text = item.textContent.toLowerCase();
+        item.style.display = text.includes(filter) ? '' : 'none';
+      });
+    });
+  </script>
+
+</body>
+</html>
+
